@@ -1,0 +1,418 @@
+<html>
+    <head>
+        <style>
+            *{
+                box-sizing: border-box;
+                margin: 0;
+                border: 0px solid green;
+            }
+            html{
+                height: 100vh;
+            }
+            .body{
+                display: flex;
+                flex-direction: row;
+            }
+            .A{
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                overflow-x: scroll;
+                scrollbar-width: none;
+                background-color: rgb(247, 245, 243);
+            }
+            .aItems{
+                margin: 8px;
+                margin-top: 16px;
+            }
+
+            .Chats{
+                display: flex;
+                flex-direction: column;
+                padding: 8px;
+                min-height: 0;
+                overflow-y: scroll;
+                scrollbar-width: thin;
+            }
+            .chat{
+                display: flex;
+                flex-direction: row;
+                margin-bottom: 12px;
+                align-content: center;
+                margin-top: 12px;
+            }
+            .hovD:hover{
+                background-color: rgb(247, 245, 243);
+            }
+            .dp{
+                align-content: center;
+                margin-right: 14px;
+                margin-left: 8px;
+            }
+            .ch{
+                display: flex; flex-direction: column; flex-grow: 1;
+            }
+            .nt{
+                display: flex;
+            }
+            .name{
+                display: flex; flex-grow: 1;
+            }
+            .hrCh{
+                border: 0.5px solid rgb(0,0,0,0.1);
+            }
+            .b3{
+                border: 0.5px solid rgb(0,0,0,0.3);
+                border-radius: 16px;
+                padding: 8px;
+            }
+
+
+
+        </style>
+    </head>
+    <body class="body">
+        <div class="A" style="width:4%; min-width: 62px;">
+            <div class="a" style="display: flex; flex-direction: column;">
+                <div class="aItems"> <img src="https://images.icon-icons.com/3922/PNG/512/chat_new_whatsapp_icon_250041.png"  style="height: 30px; width: 30px;"></div>
+                <div class="aItems"> <img src="https://img.icons8.com/?size=160&id=PSm2euxF98ga&format=png" style="height: 30px; width: 30px;"></div>
+                <div class="aItems" hidden="true"> Channels</div>
+                <div class="aItems"> <img src="https://www.pngfind.com/pngs/m/283-2836870_community-icon-transparent-background-png-download-transparent-transparent.png" style="height: 30px; width: 30px; background-color: white;"></div>
+                <hr class="aItems" style="border: 1px solid rgb(0,0,0,0.1);"></hr>
+                <div class="aItems"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/meta-ai-icon.png" style="height: 30px; width: 30px;"></div>
+
+            </div>
+
+            <div class="a">
+                <div class="aItems">Media</div>
+                <div class="aItems">You</div>
+            </div>
+        </div>
+
+        <hr style="border: 1px solid rgb(0,0,0,0.1);"></hr>
+        
+        <div class="B" style="display: flex; flex-direction: column; width:25% ;min-width: 275px; padding: 4px; min-height: 0;">
+            <div class="aItems" style="display: flex; flex-direction: row;">
+                <div class="wa" style="display: flex; flex-grow: 1; font-family: Georgia, 'Times New Roman', Times, serif; color: rgb(29, 170, 97); font-size: 20px; font-weight: 700;">WhatsApp</div>
+                <div class="nc">NC</div>
+                <div class="menu">Menu</div>
+            </div>
+            <div class="aItems" style="border: 0.5px solid rgb(0,0,0,0.1); border-radius: 16px;">
+                <input placeholder="Search or start a new chat" style="width: 100%; height: 35px; background-color: rgb(247, 245, 243); border-radius: 16px; padding-left: 12px;">
+            </div>
+            <div class="aItems" style="display: flex; gap: 8px;">
+                <div class="b3">All</div>
+                <div class="b3">Unread</div>
+                <div class="b3">Favourites</div>
+                <div class="b3">Groups</div>
+            </div>
+            <div class="aItems" style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; padding-left: 8px;">Archived</div>
+            <div class="Chats">
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+                <hr class="hrCh"></hr>
+                <div class="hovD">
+                <div class="chat">
+                    <div class="dp">DP</div>
+                    <div class="ch">
+                        <div class="nt">
+                            <div class="name">Name</div>
+                            <div class="time">Time</div>
+                        </div>
+                        <div class="lm">Last Message</div>
+
+                    </div>
+                </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <hr style="border: 1px solid rgb(0,0,0,0.1);"></hr>
+        
+        <div class="C" style="width: 71%; display: flex; flex-direction: column;">
+            <div class="c1" style="display: flex; padding: 4px;">
+                <div class="c1A" style="display: flex; flex-grow: 1;">
+                    <div class="dp" style="align-content: center;">DP</div>
+                    <div class="ch" style="display: flex; flex-direction: column; flex-grow: 1;">
+                        <div class="name">Name</div>
+                        <div class="seen">Last Seen</div>
+                    </div>
+                </div>
+                <div class="c1B" style="display: flex; align-items: center;">
+                    <div class="call">Call</div>
+                    <div class="search">Search</div>
+                    <div class="menu">Menu</div>
+
+                </div>
+            </div>
+            <hr class="hrCh"></hr>
+            <div class="c2" style="display: flex; flex-grow: 1; flex-direction: column; background-image: url(https://i.pinimg.com/736x/8c/98/99/8c98994518b575bfd8c949e91d20548b.jpg); min-height: 0; overflow-y: scroll; scrollbar-width: thin;">
+
+            <div class="messagesL" style="padding: 8px; background-color: white; margin: 8px; width: fit-content; border-radius: 12px; max-width: 500px;">भौतिक राशियाँ (Physical Quantities) </div>
+            <div class="messagesR" style="padding: 8px; background-color: #DCF8C6; margin: 8px; width: fit-content; border-radius: 12px; align-self: flex-end; max-width: 500px;">भौतिक राशियाँ (Physical Quantities)
+वे राशियाँ जो भौतिकी के नियमों का वर्णन कर सकती हैं, उन्हें भौतिक राशियाँ कहते हैं।
+भौतिक राशि वह होती है जिसे मापा जा सकता है।
+उदाहरण: लंबाई, द्रव्यमान, समय, दाब, तापमान, धारा और प्रतिरोध।
+भौतिक राशियों का वर्गीकरण (Classification of Physical Quantities)
+भौतिक राशियाँ दो प्रकार की होती हैं:
+मौलिक राशियाँ (Fundamental Quantities)
+व्युत्पन्न राशियाँ (Derived Quantities)
+जो राशियाँ एक-दूसरे पर निर्भर नहीं होतीं, उन्हें मौलिक राशियाँ कहते हैं।
+जो राशियाँ मौलिक राशियों के आधार पर व्यक्त की जाती हैं, उन्हें व्युत्पन्न राशियाँ कहते हैं।
+इकाइयाँ (Units)
+भौतिक राशियों को मापने के लिए उपयोग किया जाने वाला मानक इकाई (Unit) कहलाता है।
+इकाइयों के गुण (Properties of Unit)
+इकाई का आकार उपयुक्त होना चाहिए
+इकाई स्पष्ट रूप से परिभाषित होनी चाहिए
+इकाई को आसानी से पुनः उत्पन्न किया जा सके
+इकाई समय के साथ नहीं बदलनी चाहिए
+तापमान, दाब आदि से प्रभावित नहीं होनी चाहिए
+अन्य समान राशियों से तुलना करना आसान होना चाहिए
+इकाइयों के प्रकार (Types of Units)
+(i) मौलिक इकाइयाँ (Fundamental Units)
+मौलिक राशियों की इकाइयों को मौलिक इकाइयाँ कहते हैं।
+(ii) व्युत्पन्न इकाइयाँ (Derived Units)
+जो इकाइयाँ मौलिक इकाइयों से प्राप्त होती हैं, उन्हें व्युत्पन्न इकाइयाँ कहते हैं।
+इकाई पद्धति (System of Units)
+FPS प्रणाली
+लंबाई = फुट, द्रव्यमान = पाउंड, समय = सेकंड
+CGS प्रणाली
+लंबाई = सेंटीमीटर, द्रव्यमान = ग्राम, समय = सेकंड
+MKS प्रणाली
+लंबाई = मीटर, द्रव्यमान = किलोग्राम, समय = सेकंड
+SI प्रणाली
+विश्व में सबसे अधिक उपयोग की जाने वाली प्रणाली
+इसमें 7 मौलिक इकाइयाँ और 2 सहायक इकाइयाँ होती हैं
+मौलिक एवं सहायक इकाइयों की परिभाषाएँ
+मौलिक इकाइयाँ (Basic Units)
+मीटर (m)
+निर्वात में प्रकाश द्वारा तय की गई दूरी (1/299792458 सेकंड में)
+किलोग्राम (kg)
+प्लैटिनम-इरिडियम सिलेंडर का द्रव्यमान (पेरिस में रखा गया)
+सेकंड (s)
+सीज़ियम-133 परमाणु के विकिरण की 9192631770 आवृत्तियों का समय
+एम्पियर (A)
+दो समानांतर चालक (1 मीटर दूरी पर) के बीच 2×10⁻⁷ न्यूटन प्रति मीटर बल उत्पन्न करने वाली धारा
+केल्विन (K)
+जल के ट्रिपल पॉइंट के तापमान का 1/273.6 भाग
+कैंडेला (cd)
+1 cm² के परिपूर्ण ब्लैक बॉडी की प्रकाश तीव्रता का 1/60 भाग
+मोल (mol)
+0.012 kg कार्बन-12 में जितने परमाणु होते हैं, उतनी इकाइयों वाली मात्रा
+सहायक इकाइयाँ (Supplementary Units)
+रेडियन (rad)
+वृत्त के केंद्र पर वह कोण जिसकी चाप की लंबाई त्रिज्या के बराबर हो
+स्टेरेडियन (Sr)
+गोले के केंद्र पर वह ठोस कोण जिसकी सतह का क्षेत्रफल त्रिज्या² के बराबर हो
+आयामी सूत्र (Dimensional Formula)
+किसी भौतिक राशि का आयामी सूत्र यह बताता है कि उसमें कौन-कौन सी मौलिक राशियाँ शामिल हैं।
+आयामी सूत्र कैसे लिखें?
+भौतिक राशि का सूत्र लिखें
+सभी राशियों को द्रव्यमान, लंबाई, समय में बदलें
+M, L, T का उपयोग करें
+घात (powers) लिखें
+आयामों की विशेषताएँ (Characteristics of Dimensions)
+आयाम इकाई प्रणाली पर निर्भर नहीं करते
+समान आयाम वाली राशियों को जोड़ा/घटाया जा सकता है
+इकाइयों से आयाम प्राप्त किए जा सकते हैं
+अलग-अलग राशियों के आयाम समान हो सकते हैं
+गुणा/भाग से नए आयाम बनते हैं
+आयामी विश्लेषण (Dimensional Analysis)
+इसका उपयोग:
+समीकरण की शुद्धता जांचने में
+इकाइयों को बदलने में
+राशियों के संबंध निकालने में
+समरूपता का सिद्धांत (Principle of Homogeneity)
+किसी भी भौतिक समीकरण में सभी पदों के आयाम समान होने चाहिए।
+उदाहरण:
+s = ut + (½)at²
+[L] = [L] + [L]
+आयामी विश्लेषण की सीमाएँ (Defects)
+स्थिरांक (constant) नहीं मिल सकता
+3 से अधिक स्वतंत्र राशियों पर निर्भर समीकरण नहीं निकाले जा सकते
+अधिक पैरामीटर होने पर उपयोग नहीं किया जा सकता
+त्रिकोणमितीय एवं घातीय फलनों के लिए उपयोगी नहीं
+महत्वपूर्ण बिंदु (Points to Remember)
+भौतिक राशियाँ वे हैं जो मापी जा सकती हैं
+दो प्रकार: मौलिक और व्युत्पन्न
+माप का मानक = इकाई
+SI प्रणाली सबसे अधिक उपयोगी है
+इसमें 7 मौलिक और 2 सहायक इकाइयाँ हैं
+आयामी सूत्र बताता है कि कौन सी मौलिक राशियाँ शामिल हैं
+यह समरूपता सिद्धांत का पालन करता है
+सारांश शीर्षक (Headings)
+भौतिक राशियाँ
+इकाइयाँ
+इकाई प्रणाली
+मौलिक और सहायक इकाइयाँ
+आयामी सूत्र
+आयामी विश्लेषण
+समरूपता सिद्धांत
+आयामी विश्लेषण की सीमाएँ
+महत्वपूर्ण बिंदु </div>
+                
+            </div>
+
+            <div class="c3" style="display: flex; padding: 8px; gap:8px ; margin-bottom: 8px; margin-left: 8px; margin-right: 8px; border: 1px solid rgb(0,0,0,0.1); border-radius: 24px; height: 45px; background-color: white;">
+                <div class="emoji">Emoji</div>
+                <div class="attach">Attach</div>
+                <div class="type" style="display: flex; flex-grow: 1;">
+                    <input placeholder="Type a message" style="width:100%;">
+                </div>
+                <div class="sm">Send</div>
+            </div> 
+        </div>
+        </div>
+        <script>
+            function repeatChat(){
+                const content = "<p>Hi</p>";
+                const abc = document.getElementsById("Chats");
+                abc.innerHTML = content;
+            }
+            for(let i=1; i<=10; i++)
+            {
+                repeatChat();
+            }
+        </script>
+    </body>
+</html>
